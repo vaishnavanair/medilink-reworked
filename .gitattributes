@@ -1,0 +1,36 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Markdown
+*.md text diff=markdown
+
+# Source code
+*.ts text diff=typescript
+*.tsx text diff=typescript
+*.js text diff=javascript
+*.jsx text diff=javascript
+*.py text diff=python
+*.css text diff=css
+*.json text diff=json
+*.yaml text diff=yaml
+*.yml text diff=yaml
+*.toml text diff=ini
+
+# Config
+*.editorconfig text
+.gitattributes text
+.gitignore text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar.gz binary
+
+# Lock files
+package-lock.json -diff
+pnpm-lock.yaml -diff

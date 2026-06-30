@@ -1,0 +1,32 @@
+name: Continuous Integration
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    name: Lint and Format Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder — lint checks will be configured after framework setup
+        run: echo "Linting will be configured in Sprint 02 (Tooling)"
+
+  typecheck:
+    name: Type Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder — type checking will be configured after framework setup
+        run: echo "Type checking will be configured in Sprint 02 (Tooling)"
+
+  test:
+    name: Run Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder — tests will be configured after framework setup
+        run: echo "Tests will be configured in Sprint 02 (Tooling)"

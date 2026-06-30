@@ -1,0 +1,24 @@
+name: Code Quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  formatting:
+    name: Code Formatting
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder — formatting checks will be configured after framework setup
+        run: echo "Formatting checks will be configured in Sprint 02 (Tooling)"
+
+  security:
+    name: Security Scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Placeholder — security scanning will be configured after framework setup
+        run: echo "Security scanning will be configured in a future sprint"
